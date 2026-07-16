@@ -1,0 +1,26 @@
+{
+  "name": "gigapixel-image-compare",
+  "version-string": "1.0.0",
+  "description": "Gigapixel image comparison and masking tool (C++ port of the Python/PyQt6 viewer).",
+  "dependencies": [
+    {
+      "name": "libvips",
+      "features": [
+        "cplusplus",
+        "tiff",
+        "png",
+        "jpeg",
+        "webp"
+      ]
+    },
+    "glfw3",
+    "pkgconf",
+    {
+      "name": "imgui",
+      "features": [
+        "glfw-binding",
+        "opengl3-binding"
+      ]
+    }
+  ]
+}
