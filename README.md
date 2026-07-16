@@ -1,10 +1,7 @@
 # Gigapixel Image Comparison & Masking — C++ / native executables
 
 A native desktop tool to compare **2–4 images** (same aspect ratio, any size)
-and paint an export mask. This is a **C++ port** of the Python/PyQt6 tool in
-[`../gigapixel-image-compare-mask/`](../gigapixel-image-compare-mask/) — it
-behaves the same but ships as standalone executables with **no Python
-dependency at all**.
+and paint an export mask.
 
 Two images give a **slider** (drag a vertical bar) and a **toggle** mode
 (keys `1` / `2`) plus **mask painting**; three or four images give a
