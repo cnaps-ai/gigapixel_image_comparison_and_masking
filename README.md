@@ -9,6 +9,10 @@ Two images give a **slider** (drag a vertical bar) and a **toggle** mode
 zooms together. Built for very large images — **32K × 16K, 32K × 32K, ~1 GB** —
 which a browser cannot decode whole.
 
+## Downloads
+
+Pre-built windows executables: https://drive.google.com/file/d/1sojn-5gIVy5Vu-CWpKYLEm7RnvRVX8qa/view?usp=drive_link
+
 ## What replaced what
 
 | Python (`gigapixel-image-compare-mask`) | C++ (this project)                       |
